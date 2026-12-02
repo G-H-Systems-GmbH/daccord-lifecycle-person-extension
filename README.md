@@ -80,7 +80,7 @@ Die Extension ist die Standardvorlage für Kundenprojekte. Unter welchen Feldnam
 Getestet wird mit dem `-runnable.jar` gegen ein echtes daccord-2.3-System mit IP Lifecycle. Die Extension verbindet sich mit der SystemDB, übergibt das Test-Ereignis direkt an den Consumer (ohne Kafka) und **startet echte Workflows und schreibt in die Datenbank** – nur gegen ein Testsystem.
 
 ```bash
-java -Dlog4j2.level=DEBUG -jar daccord-lifecycle-person-extension-2.0.0-runnable.jar \
+java -Dlog4j2.level=DEBUG -jar daccord-lifecycle-person-extension-2.0.1-runnable.jar \
   config.xml test_event_entry.xml
 ```
 
@@ -93,7 +93,7 @@ java -Dlog4j2.level=DEBUG -jar daccord-lifecycle-person-extension-2.0.0-runnable
 | Sprache | Java 21 |
 | Build | Maven, Shade-Plugin für das `-runnable.jar` (Test) |
 | Plattform | daccord 2.3, inchorus-daccord-lifecycle-extension 2.3.3, gadget-core 4.x |
-| Workflows | inchorus-camunda-plugin 2.0.17 (wie daccord-requests-gadget und daccord-workflow-engine 2.3) |
+| Workflows | inchorus-camunda-plugin 3.0.0 (wie daccord-requests-gadget und daccord-workflow-engine 2.3) |
 | Logging | Log4j 2 |
 
 ## Bauen

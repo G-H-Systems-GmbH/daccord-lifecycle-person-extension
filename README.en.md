@@ -80,7 +80,7 @@ The extension is the standard template for customer projects. The `PersonCandida
 Testing uses the `-runnable.jar` against a real daccord 2.3 system with IP Lifecycle. The extension connects to the SystemDB, passes the test event directly to the consumer (without Kafka) and **starts real workflows and writes to the database** – only against a test system.
 
 ```bash
-java -Dlog4j2.level=DEBUG -jar daccord-lifecycle-person-extension-2.0.0-runnable.jar \
+java -Dlog4j2.level=DEBUG -jar daccord-lifecycle-person-extension-2.0.1-runnable.jar \
   config.xml test_event_entry.xml
 ```
 
@@ -93,7 +93,7 @@ java -Dlog4j2.level=DEBUG -jar daccord-lifecycle-person-extension-2.0.0-runnable
 | Language | Java 21 |
 | Build | Maven, Shade plugin for the `-runnable.jar` (test) |
 | Platform | daccord 2.3, inchorus-daccord-lifecycle-extension 2.3.3, gadget-core 4.x |
-| Workflows | inchorus-camunda-plugin 2.0.17 (like daccord-requests-gadget and daccord-workflow-engine 2.3) |
+| Workflows | inchorus-camunda-plugin 3.0.0 (like daccord-requests-gadget and daccord-workflow-engine 2.3) |
 | Logging | Log4j 2 |
 
 ## Building
